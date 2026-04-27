@@ -1,0 +1,32 @@
+[
+  {
+    "step": 5,
+    "model": "Qwen/Qwen3-1.7B",
+    "mode": "generative",
+    "ranker": "MiniLM-dense",
+    "context": "top-5 retrieved",
+    "n_queries": 1000,
+    "metrics": {
+      "EM": 0.449,
+      "F1": 0.5682341637747096,
+      "EM-strict": 0.449,
+      "EM-loose": 0.613,
+      "BERTScore": 0.9103122353553772
+    }
+  },
+  {
+    "step": 5,
+    "model": "Qwen/Qwen3-1.7B",
+    "mode": "generative",
+    "ranker": "MiniLM-mixture",
+    "context": "top-5 retrieved",
+    "n_queries": 1000,
+    "metrics": {
+      "EM": 0.454,
+      "F1": 0.571817497108043,
+      "EM-strict": 0.454,
+      "EM-loose": 0.615,
+      "BERTScore": 0.9112310409545898
+    }
+  }
+]

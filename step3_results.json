@@ -1,0 +1,14 @@
+{
+  "step": 3,
+  "model": "Qwen/Qwen3-1.7B",
+  "mode": "open-book generative",
+  "context": "oracle",
+  "n_queries": 1000,
+  "metrics": {
+    "EM": 0.567,
+    "F1": 0.7087394380669808,
+    "EM-strict": 0.567,
+    "EM-loose": 0.782,
+    "BERTScore": 0.9282496571540833
+  }
+}

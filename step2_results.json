@@ -1,0 +1,14 @@
+{
+  "step": 2,
+  "model": "deepset/roberta-base-squad2",
+  "mode": "extractive",
+  "context": "oracle",
+  "n_queries": 1000,
+  "metrics": {
+    "EM": 0.647,
+    "F1": 0.7597919976617808,
+    "EM-strict": 0.647,
+    "EM-loose": 0.814,
+    "BERTScore": 0.9404119253158569
+  }
+}

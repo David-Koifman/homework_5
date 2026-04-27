@@ -1,0 +1,62 @@
+[
+  {
+    "step": 4,
+    "model": "deepset/roberta-base-squad2",
+    "mode": "extractive",
+    "ranker": "MiniLM-dense",
+    "context": "top-1 retrieved",
+    "n_queries": 1000,
+    "metrics": {
+      "EM": 0.466,
+      "F1": 0.5566657529223143,
+      "EM-strict": 0.466,
+      "EM-loose": 0.602,
+      "BERTScore": 0.9033935070037842
+    }
+  },
+  {
+    "step": 4,
+    "model": "deepset/roberta-base-squad2",
+    "mode": "extractive",
+    "ranker": "MiniLM-mixture",
+    "context": "top-1 retrieved",
+    "n_queries": 1000,
+    "metrics": {
+      "EM": 0.471,
+      "F1": 0.562332419588981,
+      "EM-strict": 0.471,
+      "EM-loose": 0.603,
+      "BERTScore": 0.9085779786109924
+    }
+  },
+  {
+    "step": 4,
+    "model": "Qwen/Qwen3-1.7B",
+    "mode": "generative",
+    "ranker": "MiniLM-dense",
+    "context": "top-1 retrieved",
+    "n_queries": 1000,
+    "metrics": {
+      "EM": 0.407,
+      "F1": 0.5224166256081305,
+      "EM-strict": 0.407,
+      "EM-loose": 0.564,
+      "BERTScore": 0.9014430046081543
+    }
+  },
+  {
+    "step": 4,
+    "model": "Qwen/Qwen3-1.7B",
+    "mode": "generative",
+    "ranker": "MiniLM-mixture",
+    "context": "top-1 retrieved",
+    "n_queries": 1000,
+    "metrics": {
+      "EM": 0.413,
+      "F1": 0.5286112643027692,
+      "EM-strict": 0.413,
+      "EM-loose": 0.572,
+      "BERTScore": 0.9023137092590332
+    }
+  }
+]
